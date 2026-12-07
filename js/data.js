@@ -546,7 +546,7 @@ window.LYRA_DATA = (() => {
       ],
     },
     {
-      id: 'ink', name: 'Ink', group: 'art', roles: ['artDir', 'design'], color: 'var(--c-gray)',
+      id: 'ink', name: 'Ink', group: 'art', roles: ['design'], color: 'var(--c-gray)',
       bio: {
         zh: '参与共鸣线音乐企划的视觉设计，负责 Logo 及宣传海报制作，也长年为北美电竞公会 Deman Esport 设计各类宣传物料。注重设计与主题的结合，希望通过视觉表达准确传达作品特色，并塑造清晰统一的设计。',
         en: 'Visual design for LyraLine, responsible for the logo and promotional posters; long-time designer of promotional materials for the North American esports organization Deman Esport.<br>Caring deeply about the fit between design and concept, aiming to convey each work\'s identity through graphics and build a clear, unified visual language.',
