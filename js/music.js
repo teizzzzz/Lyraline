@@ -49,9 +49,9 @@
       duration: 312, cover: 'docs/img/kiku-hito-listener.webp',
       links: [ { label: 'Bilibili', url: 'https://b23.tv/64i0Rah' } ] },
 
-    { id: 5, type: 'Single', mode: 'none',
+    { id: 5, type: 'Single', mode: 'file',
       name: { zh: '聆听者 (English ver.)', en: 'The Listener (English ver.)', ja: '聴く人 (English ver.)' },
-      duration: null, cover: 'docs/img/kiku-hito-listener.webp' },
+      duration: 41, musicUrl: 'docs/audio/listener-en-preview.mp3', cover: 'docs/img/kiku-hito-listener.webp' },
 
     { id: 6, type: 'Single', mode: 'file',
       name: { zh: '水上都市', en: 'Aquapolis', ja: 'アクアポリス' },
@@ -68,6 +68,10 @@
     { id: 9, type: 'Single', mode: 'file',
       name: { zh: '暮霭', en: 'Haze', ja: '夕靄' },
       duration: null, musicUrl: 'docs/audio/haze-preview.mp3', cover: '' },
+
+    { id: 13, type: 'Single', mode: 'file',
+      name: { zh: '暮霭 (feat. 常夜謠)', en: 'Haze (feat. 常夜謠)', ja: '夕靄 (feat. 常夜謠)' },
+      duration: 34, musicUrl: 'docs/audio/haze-feat-preview.mp3', cover: '' },
 
     { id: 11, type: 'Single', mode: 'file',
       name: '■■■■',
@@ -99,9 +103,9 @@
      试听时长：从预览文件读取 metadata（只读取、不播放）
      ------------------------------------------------------------------ */
   const timeOf = m => m.duration ? fmt(m.duration) : (m.mode === 'file' ? '??:??' : '???');
-  /* TOTAL = 除 01 Aftertones / 05 English ver. 外所有已知时长之和 */
+  /* TOTAL = 除 01 Aftertones 外所有已知时长之和 */
   function updateTotal() {
-    const secs = MUSIC.filter(m => m.id !== 1 && m.id !== 5)
+    const secs = MUSIC.filter(m => m.id !== 1)
       .reduce((s, m) => s + (m.duration || 0), 0);
     $('#statTotal').textContent = secs ? fmt(secs) : '0:00';
   }
