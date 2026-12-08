@@ -23,7 +23,6 @@
     { id: 'world',   letter: 'C', latin: 'WORLD',   key: 'nav.world',   subs: ['world.sub1', 'world.sub2', 'world.sub3'] },
     { id: 'members', letter: 'D', latin: 'MEMBERS', key: 'nav.members', subs: ['members.sub1', 'members.sub2', 'members.sub3'] },
     { id: 'about',   letter: 'E', latin: 'ABOUT',   key: 'nav.about',   subs: ['about.sub1', 'about.sub2'] },
-    { id: 'deck',    letter: 'F', latin: 'DECK',    key: 'nav.deck',    subs: [] },
   ];
 
   // 唱片：每个板块一张（草图："切换一次目录就换一个唱片"）
@@ -39,7 +38,6 @@
     { id: 'members', img: 'assets/img/discs/d.webp',   color: '#4d6f9e', label: '#eaf0f8', ink: '#182636', text: 'D · MEMBERS' },
     { id: 'about',   img: 'assets/img/discs/e.webp',   free: true, scale: 1.15,
                      color: '#b95c4b', label: '#f9ebe7', ink: '#3a1d17', text: 'E · ABOUT' },
-    { id: 'deck',    color: '#1b1b1b', label: '#f2eee4', ink: '#f2eee4', text: 'F · DECK' },
   ];
 
   /* ---------- 动效参数 ---------- */
